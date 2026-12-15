@@ -1,0 +1,13 @@
+START 12 jobs, workers 4
+1/12 seed=11 lr=0.02 bp a=0.0 acc=0.936 ep=60 reason=complete seconds=33
+2/12 seed=22 lr=0.02 bp a=0.0 acc=0.924 ep=60 reason=complete seconds=33
+3/12 seed=11 lr=0.02 event a=1.0 acc=0.932 ep=60 reason=complete seconds=81
+4/12 seed=11 lr=0.02 event a=0.0 acc=0.936 ep=60 reason=complete seconds=86
+5/12 seed=22 lr=0.02 event a=1.0 acc=0.916 ep=60 reason=complete seconds=98
+6/12 seed=22 lr=0.02 event a=0.0 acc=0.931 ep=60 reason=complete seconds=100
+7/12 seed=11 lr=0.05 bp a=0.0 acc=0.800 ep=60 reason=complete seconds=117
+8/12 seed=22 lr=0.05 bp a=0.0 acc=0.947 ep=60 reason=complete seconds=120
+9/12 seed=11 lr=0.05 event a=1.0 acc=0.846 ep=60 reason=complete seconds=143
+10/12 seed=22 lr=0.05 event a=1.0 acc=0.451 ep=60 reason=complete seconds=167
+11/12 seed=11 lr=0.05 event a=0.0 acc=0.224 ep=60 reason=complete seconds=173
+12/12 seed=22 lr=0.05 event a=0.0 acc=0.272 ep=60 reason=complete seconds=191

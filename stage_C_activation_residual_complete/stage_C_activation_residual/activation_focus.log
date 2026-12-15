@@ -1,0 +1,14 @@
+START todo 59 of 60 workers 4
+DONE 5/59 tanh  H25 lr0.1 d0 a0.0 acc0.952 t21.4s
+DONE 10/59 tanh  H25 lr0.1 d0 a0.0 acc0.962 t36.3s
+DONE 15/59 relu  H25 lr0.1 d0 a0.0 acc0.100 t50.5s
+DONE 20/59 relu  H25 lr0.1 d4 a1.0 acc0.100 t62.0s
+DONE 25/59 relu  H25 lr0.1 d0 a0.0 acc0.147 t73.5s
+DONE 30/59 relu  H25 lr0.1 d4 a1.0 acc0.102 t85.8s
+DONE 35/59 gelu  H25 lr0.1 d0 a0.0 acc0.102 t107.6s
+DONE 40/59 gelu  H25 lr0.1 d0 a0.0 acc0.102 t131.9s
+DONE 45/59 silu  H25 lr0.1 d4 a0.0 acc0.102 t156.7s
+DONE 50/59 silu  H25 lr0.1 d4 a0.0 acc0.100 t175.9s
+DONE 55/59 silu  H25 lr0.1 d0 a0.0 acc0.102 t193.1s
+DONE 59/59 silu  H25 lr0.1 d4 a1.0 acc0.102 t208.0s
+FINISHED 59 jobs elapsed 207.993747521

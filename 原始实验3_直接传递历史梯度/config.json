@@ -1,0 +1,26 @@
+{
+  "epochs": 120,
+  "depths": [
+    3,
+    5,
+    7,
+    9
+  ],
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "methods": [
+    "bp_task",
+    "bp_joint",
+    "local",
+    "delay_task",
+    "delay_joint"
+  ],
+  "batch_size": 32,
+  "lr": 0.05,
+  "alpha": 1.0,
+  "record_every": 5,
+  "outdir": "/mnt/data/local_learning_experiment3"
+}

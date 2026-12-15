@@ -1,0 +1,17 @@
+{
+  "depths": [
+    49
+  ],
+  "seeds": [
+    11
+  ],
+  "methods": [
+    "block16_snapshot"
+  ],
+  "epochs": 25,
+  "record_every": 10,
+  "lr": 0.05,
+  "alpha": 1.0,
+  "batch_size": 32,
+  "outdir": "/mnt/data/local_learning_experiment4/depth49block16snap"
+}

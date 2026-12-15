@@ -1,0 +1,2 @@
+depth,method,test_acc,acc_sd,test_loss,var_last
+9,innovation_exact,0.8866666555404663,,0.4260023832321167,0.4671985059976578

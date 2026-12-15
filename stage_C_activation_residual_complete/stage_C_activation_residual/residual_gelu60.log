@@ -1,0 +1,5 @@
+START todo 15 of 15 workers 4
+DONE 5/15 gelu res H25 lr0.05 d4 a0.0 acc0.839 t24.3s
+DONE 10/15 gelu res H25 lr0.05 d0 a0.0 acc0.961 t66.8s
+DONE 15/15 gelu res H25 lr0.05 d4 a1.0 acc0.970 t113.7s
+FINISHED 15 jobs elapsed 113.69138509000004

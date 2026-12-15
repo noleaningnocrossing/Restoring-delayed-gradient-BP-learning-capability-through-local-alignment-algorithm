@@ -1,0 +1,3 @@
+# Long run continuation, Stage B
+
+Start with `python extend.py --seed 11 --epochs 600` and `python extend.py --seed 102 --epochs 600`. Requires installed PyTorch, NumPy, scikit-learn, and code under `references/stage_B`. 60-epoch weights were not available; the experiments reproduce epochs 0–60 deterministically and then continue. Original Stage B `DATA_SEED=20261201`, original batch sampler, model/relay classes, LR 0.1, 25 hidden Tanh layers, distributed max lag=4, alpha=1. Full train states are saved every 50 epochs in `.pt` files; only selected states are included in the ZIP. They are Python pickles: load only trusted snapshots. `REPORT.md` is the Chinese report.

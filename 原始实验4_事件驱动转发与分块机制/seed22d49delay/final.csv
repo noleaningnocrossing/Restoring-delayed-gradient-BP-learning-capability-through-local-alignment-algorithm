@@ -1,0 +1,2 @@
+hop,version,relay_count,avg_stage_delay,max_contexts,max_packets,peak_extra_mib,pending_contexts,seed,depth,method,epochs,steps,test_acc,test_loss,var_last,elapsed_sec
+1,current,51450,24.80952380952381,1274,49,38.4248046875,1225,22,49,delay1,25,1075,0.10000000149011612,,,18.51469960999998

@@ -1,0 +1,19 @@
+START todo 81 of 81 workers 3
+DONE 5/81 relu  H25 lr0.02 d4 a1.0 acc0.466 t11.6s
+DONE 10/81 relu  H25 lr0.05 d0 a0.0 acc0.844 t17.9s
+DONE 15/81 relu  H25 lr0.05 d4 a0.0 acc0.098 t28.7s
+DONE 20/81 relu  H25 lr0.1 d0 a0.0 acc0.609 t40.2s
+DONE 25/81 relu  H25 lr0.1 d0 a0.0 acc0.668 t46.1s
+DONE 30/81 gelu  H25 lr0.02 d0 a0.0 acc0.636 t62.5s
+DONE 35/81 gelu  H25 lr0.02 d4 a1.0 acc0.102 t80.4s
+DONE 40/81 gelu  H25 lr0.05 d4 a0.0 acc0.127 t94.8s
+DONE 45/81 gelu  H25 lr0.1 d4 a0.0 acc0.081 t110.3s
+DONE 50/81 gelu  H25 lr0.1 d4 a1.0 acc0.102 t127.1s
+DONE 55/81 gelu  H25 lr0.1 d4 a1.0 acc0.102 t145.4s
+DONE 60/81 silu  H25 lr0.02 d4 a0.0 acc0.118 t159.1s
+DONE 65/81 silu  H25 lr0.05 d4 a0.0 acc0.108 t171.0s
+DONE 70/81 silu  H25 lr0.05 d4 a1.0 acc0.101 t187.0s
+DONE 75/81 silu  H25 lr0.1 d4 a0.0 acc0.107 t194.4s
+DONE 80/81 silu  H25 lr0.1 d4 a1.0 acc0.100 t206.2s
+DONE 81/81 silu  H25 lr0.1 d4 a1.0 acc0.102 t215.6s
+FINISHED 81 jobs elapsed 215.591204263

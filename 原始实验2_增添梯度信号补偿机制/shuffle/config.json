@@ -1,0 +1,23 @@
+{
+  "epochs": 120,
+  "batch_size": 32,
+  "lr": 0.05,
+  "alpha": 1.0,
+  "ridge": 0.001,
+  "gain": 1.0,
+  "clip": 10.0,
+  "depths": [
+    3,
+    5,
+    7
+  ],
+  "seeds": [
+    11,
+    22
+  ],
+  "methods": [
+    "innovation_comp_shuffled"
+  ],
+  "record_every": 5,
+  "outdir": "/mnt/data/local_learning_experiment2/shuffle"
+}

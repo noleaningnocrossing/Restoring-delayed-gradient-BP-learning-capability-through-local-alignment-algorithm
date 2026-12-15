@@ -1,0 +1,20 @@
+{
+  "max_abs_bp_joint_vs_autograd": 2.3646862246096134e-11,
+  "exact_lowrank_log_vs_full_snapshot": {
+    "5": {
+      "max_parameter_deviation": 1.1920928955078125e-07,
+      "snapshot_peak_mib": 0.36669921875,
+      "log_peak_mib": 1.8583984375
+    },
+    "9": {
+      "max_parameter_deviation": 8.940696716308594e-08,
+      "snapshot_peak_mib": 0.94482421875,
+      "log_peak_mib": 3.98583984375
+    },
+    "13": {
+      "max_parameter_deviation": 1.043081283569336e-07,
+      "snapshot_peak_mib": 1.77294921875,
+      "log_peak_mib": 6.73828125
+    }
+  }
+}

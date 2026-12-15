@@ -1,0 +1,5 @@
+START todo 12 of 12 workers 4
+DONE 5/12 relu res H25 lr0.05 d4 a0.0 acc0.108 t9.6s
+DONE 10/12 relu res H25 lr0.05 d4 a1.0 acc0.748 t16.7s
+DONE 12/12 gelu res H25 lr0.05 d4 a1.0 acc0.963 t21.4s
+FINISHED 12 jobs elapsed 21.439967682000088

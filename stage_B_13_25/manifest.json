@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-04",
+  "project": "Stage B: uniform distributed delay boundary, depths 13 and 25",
+  "counts": {
+    "primary_25ep": 385,
+    "snapshot_controls_25ep": 20,
+    "long_checks_60ep": 15,
+    "total": 420
+  },
+  "versions": {
+    "python": "3.13.5",
+    "torch": "2.10.0+cpu",
+    "numpy": "2.3.5",
+    "sklearn": "1.8.0",
+    "pandas": "2.2.3"
+  },
+  "dataset_split_seed": 20261201,
+  "paired_seeds": [
+    11,
+    22,
+    33,
+    101,
+    102
+  ],
+  "main_depths": [
+    13,
+    25
+  ],
+  "max_delays": [
+    0,
+    1,
+    2,
+    4
+  ],
+  "alignment_weights": [
+    0,
+    1
+  ],
+  "main_lrs_13": [
+    0.02,
+    0.05,
+    0.075,
+    0.1,
+    0.15,
+    0.2,
+    0.25
+  ],
+  "main_lrs_25": [
+    0.02,
+    0.05,
+    0.075,
+    0.1
+  ],
+  "round4_sha256": "3a8f9139df670adbbb1adf0d4269e68a1cb491934430677aaceb1746ffc67bfb",
+  "round7_sha256": "299c8c79d73b806dc16dbd72a61a9f3455284fda36a435ed84ebc6b84c952a47"
+}

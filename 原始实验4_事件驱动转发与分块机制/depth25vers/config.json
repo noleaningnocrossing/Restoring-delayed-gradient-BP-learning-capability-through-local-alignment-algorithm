@@ -1,0 +1,18 @@
+{
+  "depths": [
+    25
+  ],
+  "seeds": [
+    11
+  ],
+  "methods": [
+    "block4_snapshot",
+    "block4_log"
+  ],
+  "epochs": 25,
+  "record_every": 10,
+  "lr": 0.05,
+  "alpha": 1.0,
+  "batch_size": 32,
+  "outdir": "/mnt/data/local_learning_experiment4/depth25vers"
+}

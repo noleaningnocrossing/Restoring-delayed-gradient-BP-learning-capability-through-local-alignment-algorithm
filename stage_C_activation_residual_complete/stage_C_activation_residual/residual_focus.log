@@ -1,0 +1,17 @@
+START todo 75 of 81 workers 4
+DONE 5/75 tanh res H25 lr0.05 d0 a0.0 acc0.957 t21.1s
+DONE 10/75 tanh res H25 lr0.05 d4 a1.0 acc0.954 t34.5s
+DONE 15/75 tanh res H25 lr0.1 d4 a0.0 acc0.966 t48.5s
+DONE 20/75 relu res H25 lr0.02 d0 a0.0 acc0.956 t63.1s
+DONE 25/75 relu res H25 lr0.02 d4 a1.0 acc0.949 t74.5s
+DONE 30/75 relu res H25 lr0.05 d4 a1.0 acc0.476 t83.8s
+DONE 35/75 relu res H25 lr0.05 d4 a0.0 acc0.113 t88.8s
+DONE 40/75 relu res H25 lr0.05 d0 a0.0 acc0.966 t92.4s
+DONE 45/75 relu res H25 lr0.1 d4 a1.0 acc0.113 t95.3s
+DONE 50/75 gelu res H25 lr0.02 d0 a0.0 acc0.952 t107.5s
+DONE 55/75 gelu res H25 lr0.02 d4 a1.0 acc0.948 t126.6s
+DONE 60/75 gelu res H25 lr0.05 d0 a0.0 acc0.959 t144.4s
+DONE 65/75 gelu res H25 lr0.1 d4 a0.0 acc0.084 t154.9s
+DONE 70/75 gelu res H25 lr0.1 d4 a1.0 acc0.391 t165.3s
+DONE 75/75 gelu res H25 lr0.1 d0 a0.0 acc0.973 t173.3s
+FINISHED 75 jobs elapsed 173.29803312

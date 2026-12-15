@@ -1,0 +1,17 @@
+{
+  "depths": [
+    13
+  ],
+  "seeds": [
+    11
+  ],
+  "methods": [
+    "block4_log"
+  ],
+  "epochs": 20,
+  "record_every": 10,
+  "lr": 0.05,
+  "alpha": 1.0,
+  "batch_size": 32,
+  "outdir": "/mnt/data/local_learning_experiment4/log13"
+}

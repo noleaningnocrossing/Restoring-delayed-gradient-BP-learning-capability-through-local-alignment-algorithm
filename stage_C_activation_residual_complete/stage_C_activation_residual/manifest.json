@@ -1,0 +1,12 @@
+{
+  "total_runs": 276,
+  "runs_by_status": {
+    "completed": 220,
+    "nonfinite": 56
+  },
+  "runs_by_phase": {
+    "activation": 168,
+    "residual": 108
+  },
+  "self_contained_files": 304
+}

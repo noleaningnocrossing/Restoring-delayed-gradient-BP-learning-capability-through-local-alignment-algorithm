@@ -1,0 +1,6 @@
+START todo 300 of 300 workers 4
+DONE 5/300 tanh  H25 lr0.05 d4 a1.0 acc0.762 t22.5s
+DONE 10/300 tanh  H25 lr0.05 d4 a1.0 acc0.951 t37.6s
+DONE 15/300 tanh  H25 lr0.05 d0 a0.0 acc0.952 t52.0s
+DONE 20/300 tanh  H25 lr0.05 d4 a1.0 acc0.956 t66.5s
+DONE 25/300 tanh  H25 lr0.05 d4 a1.0 acc0.951 t86.4s

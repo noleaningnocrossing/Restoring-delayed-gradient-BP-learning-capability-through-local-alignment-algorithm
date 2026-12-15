@@ -1,0 +1,24 @@
+{
+  "epochs": 8,
+  "batch_size": 32,
+  "lr": 0.05,
+  "alpha": 1.0,
+  "ridge": 0.001,
+  "gain": 1.0,
+  "clip": 10.0,
+  "depths": [
+    3
+  ],
+  "seeds": [
+    11
+  ],
+  "methods": [
+    "bp_task",
+    "bp_joint",
+    "local",
+    "innovation_raw",
+    "innovation_comp"
+  ],
+  "record_every": 5,
+  "outdir": "/mnt/data/local_learning_experiment2/pilot"
+}
